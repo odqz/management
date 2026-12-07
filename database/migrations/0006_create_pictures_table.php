@@ -12,8 +12,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('pictures', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+            $table->id('pic_id');
+            $table->foreignId('project_id')->constrained('projects', 'proj_id')->onDelete('cascade');
+            $table->string('pic_path', 300);
+            $table->date('pic_upload_date');
         });
     }
 

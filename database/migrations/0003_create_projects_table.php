@@ -12,8 +12,14 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('projects', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+            $table->id('proj_id');
+            $table->string('proj_name', 120);
+            $table->text('proj_description');
+            $table->enum('proj_status', ['planned', 'active', 'completed']);
+            $table->enum('proj_type', ['public', 'private']);
+            $table->string('proj_access_code', 100);
+            $table->date('proj_start_date');
+            $table->date('proj_end_date');
         });
     }
 
