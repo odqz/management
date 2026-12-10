@@ -1,0 +1,47 @@
+@import './auth/auth.css';
+
+@font-face {
+  font-family: 'Quicksand regular';
+  src: url('../fonts/Quicksand-Regular.ttf');
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'Quicksand bold';
+  src: url('../fonts/Quicksand-Bold.ttf');
+  font-weight: bold;
+}
+
+:root {
+  --primary: #09090b;
+  --secondary: #18181b;
+  --accent: #27272a;
+  --text: #a1a1aa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Quicksand regular';
+}
+
+body {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  background-color: var(--secondary);
+  padding: 10px;
+}
+
+main {
+  background-color: var(--primary);
+  width: 100%;
+  border: 1px solid var(--accent);
+  border-radius: 15px;
+}
+
+main > div {
+  border-radius: 15px;
+}

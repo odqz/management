@@ -1,0 +1,115 @@
+.auth-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 64px;
+  background-color: var(--secondary);
+  border-radius: 15px;
+  width: 40%;
+}
+
+.auth-title {
+  align-self: center;
+  text-align: center;
+}
+
+.auth-title > h1 {
+  font-family: 'Quicksand bold';
+  color: #ebebeb;
+  margin-bottom: 8px;
+  font-size: 2.2rem;
+}
+
+.auth-title > p {
+  color: var(--text);
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.auth-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text);
+  letter-spacing: 1px;
+}
+
+.auth-field > label {
+  font-family: 'Quicksand bold';
+}
+
+.auth-field > input {
+  background-color: var(--primary);
+  font-size: 16px;
+  padding: 10px 10px;
+  color: #ebebeb;
+  border-radius: 6px;
+  border: 1px solid #383838;
+  letter-spacing: 2px;
+}
+
+.auth-field > input[type="password"] {
+  letter-spacing: 4px;
+}
+
+.auth-field > input:focus {
+  outline: none;
+  border: 1px solid #8b8b8b;
+}
+
+.auth-actions {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.auth-actions > button {
+  padding: 12px 36px;
+  background-color: var(--primary);
+  border: none;
+  color: #ebebeb;
+  border-radius: 16px;
+  font-size: 16px;
+  font-family: 'Quicksand bold';
+  letter-spacing: 1px;
+  transition: all 0.6s ease;
+}
+
+.auth-actions > button:hover, .auth-actions > button:focus {
+  outline: none;
+  cursor: pointer;
+  color: var(--primary);
+  background-color: var(--text);
+}
+
+.auth-actions > p {
+  color: var(--text);
+}
+
+.auth-actions > p > a {
+  color: rgb(91, 88, 255);
+  text-decoration: none;
+  font-family: 'Quicksand bold';
+  letter-spacing: 1px;
+  transition: all 0.4s ease;
+}
+
+.auth-actions > p > a:hover {
+  color: rgb(24, 20, 255);
+}
