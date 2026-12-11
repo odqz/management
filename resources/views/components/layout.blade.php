@@ -24,7 +24,7 @@
             <i class="fa fa-cubes"></i>
             <p>Dashboard</p>
           </a>
-          <a href="{{ route('projects') }}" class="sidebar-link {{ Route::is('projects') ? 'active' : '' }}">
+          <a href="{{ route('projects.index') }}" class="sidebar-link {{ Route::is('projects') ? 'active' : '' }}">
             <i class="fa fa-code-branch"></i>
             <p>Projects</p>
           </a>
