@@ -30,7 +30,7 @@ class AuthController extends Controller
 
         Auth::attempt($validated);
 
-        return redirect('/');
+        return redirect()->route('dashboard');
     }
 
     /**
@@ -56,7 +56,7 @@ class AuthController extends Controller
 
         Auth::login($user);
 
-        return redirect('/');
+        return redirect()->route('dashboard');
     }
 
     public function logout()

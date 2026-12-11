@@ -15,7 +15,14 @@ Route::middleware('guest')->group(function () {
 });
 
 Route::middleware('auth')->group(function () {
-    Route::get('/', function () { return view('welcome'); });
+    Route::get('/', function () { return view('dashboard'); })->name('dashboard');
+    
+    // For testing purposes
+    Route::get('/projects', function () { return view('dashboard'); })->name('projects');
+    Route::get('/tasks', function () { return view('dashboard'); })->name('tasks');
+    Route::get('/teams', function () { return view('dashboard'); })->name('teams');
+    Route::get('/pictures', function () { return view('dashboard'); })->name('pictures');
+    Route::get('/settings', function () { return view('dashboard'); })->name('settings');
 
     // Log out a user
     Route::delete('/logout', [AuthController::class, 'logout'])->name('logout');
