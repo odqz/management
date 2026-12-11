@@ -1,5 +1,6 @@
 @import './auth/auth.css';
 @import './components/sidebar.css';
+@import './components/navbar.css';
 
 @font-face {
   font-family: 'Quicksand regular';

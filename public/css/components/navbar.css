@@ -1,0 +1,100 @@
+.navbar-container {
+  width: 100%;
+  border-bottom: 1px solid var(--accent);
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 14px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-left > i {
+  color: var(--text);
+}
+
+.navbar-spacer {
+  background-color: var(--accent);
+  width: 2px;
+  height: 18px;
+  border-radius: 50px;
+}
+
+.navbar-form {
+  background-color: var(--secondary);
+  border-radius: 8px;
+  padding: 4px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-search-btn {
+  background-color: transparent;
+  color: var(--text);
+  border: 0;
+}
+
+.navbar-form > input {
+  background-color: transparent;
+  color: #ebebeb;
+  border: 0;
+  font-size: 18px;
+}
+
+.navbar-form > input:focus {
+  outline: none;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.navbar-actions > a {
+  text-decoration: none;
+  font-size: 20px;
+  color: var(--text);
+}
+
+.navbar-actions > a:hover > i {
+  color: #ebebeb;
+}
+
+.navbar-user-settings {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.navbar-user-settings  > img {
+  width: 30px;
+  border-radius: 50px;
+}
+
+.navbar-user-settings > h2 {
+  font-size: 16px;
+  color: var(--text);
+}
+
+.navbar-user-settings:hover {
+  background-color: var(--text);
+}
+
+.navbar-user-settings:hover > h2 {
+  color: var(--primary);
+}
