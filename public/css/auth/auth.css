@@ -13,7 +13,7 @@
   padding: 64px;
   background-color: var(--secondary);
   border-radius: 15px;
-  width: 40%;
+  width: 36%;
 }
 
 .auth-title {
@@ -54,12 +54,12 @@
 
 .auth-field > input {
   background-color: var(--primary);
-  font-size: 16px;
+  font-size: 14px;
   padding: 10px 10px;
   color: #ebebeb;
   border-radius: 6px;
   border: 1px solid #383838;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
 }
 
 .auth-field > input[type="password"] {
