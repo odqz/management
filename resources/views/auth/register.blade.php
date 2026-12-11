@@ -3,7 +3,7 @@
     <form action="{{ route('register') }}" method="post" class="auth-form">
       @csrf
       <div class="auth-title">
-        <h1>Sign Up</h1>
+        <h1>Let's get started</h1>
         <p>Please enter your information to create an account</p>
       </div>
       <div class="auth-fields">
