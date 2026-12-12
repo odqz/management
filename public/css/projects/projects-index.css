@@ -1,0 +1,99 @@
+.projects {
+  margin: 20px 32px;
+  border: 1px solid var(--accent);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.project {
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-info {
+  display: flex;
+  /* flex-direction: column; */
+  gap: 24px;
+}
+
+.project-info > h3 {
+  color: #ebebeb;
+  font-family: 'Quicksand bold';
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+.project-stats {
+  display: flex;
+  gap: 12px;
+}
+
+.project-status,
+.project-type {
+  color: var(--text);
+  padding: 4px 14px;
+  border-radius: 25px;
+  width: fit-content;
+  color: #ebebeb;
+}
+
+.project-status.planned {
+  background-color: #277da1;
+}
+
+.project-status.active {
+  background-color: #f94144;
+}
+
+.project-status.completed {
+  background-color: #90be6d;
+  color: var(--primary);
+}
+
+.project-type.public {
+  background-color: #4d908e;
+}
+
+.project-type.private {
+  background-color: #f9c74f;
+  color: var(--primary);
+}
+
+.project-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.project-actions > a {
+  text-decoration: none;
+  color: var(--primary);
+}
+
+.project-actions > a > i, .project-delete-btn > i {
+  font-size: 20px;
+  color: var(--primary);
+}
+
+.project-delete-btn, .project-actions > a {
+  background-color: var(--text);
+  border: none;
+  padding: 6px;
+  border-radius: 8px;
+  /* color: var(--primary); */
+  transition: all 0.4s ease;
+}
+
+.project-actions > a:hover, .project-delete-btn:hover {
+  cursor: pointer;
+  background-color: var(--accent);
+}
+
+.project-actions > a:hover > i, .project-delete-btn:hover > i {
+  color: var(--text);
+}
