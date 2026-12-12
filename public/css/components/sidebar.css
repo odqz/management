@@ -82,9 +82,5 @@
 }
 
 .sidebar-form > button:hover {
-  background-color: var(--primary);
-}
-
-.sidebar-form > button:hover > * {
-  color: #d4d4d4;
+  background-color: #ebebeb;
 }
