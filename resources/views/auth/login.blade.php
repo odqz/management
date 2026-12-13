@@ -7,14 +7,8 @@
         <p>Please enter your information to sign in</p>
       </div>
       <div class="auth-fields">
-        <div class="auth-field">
-          <label for="email">Email address</label>
-          <input type="email" name="email" id="email" max="255" required placeholder="Enter your email...">
-        </div>
-        <div class="auth-field">
-          <label for="password">Password</label>
-          <input type="password" name="password" id="password" max="255" required placeholder="************">
-        </div>
+        <x-auth.field type="email" label="Email address" name="email" max="255" required placeholder="Enter your email..."></x-auth.field>
+        <x-auth.field type="password" label="Password" name="password" max="255" required placeholder="************"></x-auth.field>
       </div>
       <div class="auth-actions">
         <button type="submit">Sign in</button>
