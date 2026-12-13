@@ -13,7 +13,7 @@
 </head>
 <body>
   @if(Auth::check())
-    <x-sidebar></x-sidebar>
+    <x-layout.sidebar></x-layout.sidebar>
   @endif
 
   <main>
