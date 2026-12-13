@@ -14,12 +14,12 @@ return new class extends Migration
         Schema::create('projects', function (Blueprint $table) {
             $table->id('proj_id');
             $table->string('proj_name', 120);
-            $table->text('proj_description');
+            $table->string('proj_description', 300);
             $table->enum('proj_status', ['planned', 'active', 'completed']);
             $table->enum('proj_type', ['public', 'private']);
             $table->string('proj_access_code', 100);
             $table->date('proj_start_date');
-            $table->date('proj_end_date');
+            $table->date('proj_end_date')->nullable();
         });
     }
 

@@ -13,8 +13,7 @@ return new class extends Migration
     {
         Schema::create('roles', function (Blueprint $table) {
             $table->id('role_id');
-            $table->foreignId('user_id')->constrained('users', 'id')->onDelete('cascade');
-            $table->enum('role_name', ['admin', 'user', 'guest']);
+            $table->string('role_name', 25);
         });
     }
 
