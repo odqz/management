@@ -1,1 +1,6 @@
 proj_id,proj_name,proj_description,proj_status,proj_type,proj_access_code,proj_start_date,proj_end_date
+1,Create new mysql db,Create a new database for the google drive serve,planned,private,YE58RZL,2026-07-04,
+2,Create SmallFryFries app,Create a mobile app for SFF burger chain,active,private,CE16JVJ,2026-01-09,
+3,Build new homepage for GLLM,Create a new student homepage for GLLM college,completed,public,CE08WEU,2026-03-03,2026-09-08
+4,Design a new type of slider,Create a new type of silder wich stays on your feet better,active,public,RN70BFG,2026-04-15,
+5,Form a new teleporter,Create a new teleporter that doesnt kill its users,completed,public,TV16JJF,2026-01-01,2026-12-31
