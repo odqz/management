@@ -93,7 +93,7 @@
 }
 
 .navbar-user-settings:hover {
-  background-color: #ebebeb;
+  background-color: var(--text);
 }
 
 .navbar-user-settings:hover > h2 {
