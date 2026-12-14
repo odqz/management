@@ -1,13 +1,33 @@
 <x-layout.layout>
   <x-layout.navbar></x-layout.navbar>
-  <div class="projects">
-    @foreach($projects as $project)
-      <x-projects.card 
-        id="{{ $project->proj_id }}" 
-        title="{{ $project->proj_name }}" 
-        status="{{ $project->proj_status }}" 
-        type="{{ $project->proj_type }}"
-      />
-    @endforeach
+  <div class="project-container">
+    <div class="projects-title">
+      <h2>Projects</h2>
+      <button>
+        <i class="fa fa-plus"></i>
+        <p>Create New</p>
+      </button>
+    </div>
+    <div class="projects">
+      @foreach($projects as $project)
+        <div class="project">
+          <div class="project-info">
+            <h3>{{ $project->proj_name }}</h3>
+            <p>{{ $project->proj_description }}</p>
+          </div>
+
+          <div class="project-options">
+            <div class="project-stats">
+              <p class="project-status {{ $project->proj_status }}">{{ $project->proj_status }}</p>
+              <p class="project-type {{ $project->proj_type }}">{{ $project->proj_type }}</p>
+            </div>
+
+            <a href="">
+              <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      @endforeach
+    </div>
   </div>
 </x-layout>
