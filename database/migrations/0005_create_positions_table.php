@@ -17,7 +17,7 @@ return new class extends Migration
             $table->foreignId('user_id')->constrained('users', 'id')->onDelete('cascade');
             $table->string('pos_name', 40);
             $table->date('pos_start_date');
-            $table->date('pos_end_date');
+            $table->date('pos_end_date')->nullable();
         });
     }
 

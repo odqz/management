@@ -16,7 +16,7 @@ class ProjectSeeder extends Seeder
         $file = fopen(database_path('./seeders/data/projects.csv'), 'r');
         $headers = fgetcsv($file);
 
-        while(($row = fgetcsv($file)) !== false) {
+        while (($row = fgetcsv($file)) !== false) {
             DB::table('projects')->insert(array_combine($headers, $row));
         }
     }

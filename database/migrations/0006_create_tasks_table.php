@@ -14,12 +14,12 @@ return new class extends Migration
         Schema::create('tasks', function (Blueprint $table) {
             $table->id('task_id');
             $table->foreignId('project_id')->constrained('projects', 'proj_id')->onDelete('cascade');
-            $table->foreignId('user_id')->constrained('users', 'id')->onDelete('cascade');
+            $table->foreignId('position_id')->constrained('positions', 'pos_id')->onDelete('cascade');
             $table->string('task_name', 80);
-            $table->text('description');
-            $table->enum('status', ['plan', 'design', 'development', 'testing', 'review']);
+            $table->text('task_description');
+            $table->enum('task_status', ['plan', 'design', 'development', 'testing', 'review']);
             $table->date('task_issue_date');
-            $table->date('task_finish_date');
+            $table->date('task_finish_date')->nullable();
         });
     }
 

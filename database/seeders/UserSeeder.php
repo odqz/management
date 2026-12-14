@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 
 class UserSeeder extends Seeder
@@ -14,11 +15,13 @@ class UserSeeder extends Seeder
      */
     public function run(): void
     {
-        User::create([
-            'role_id' => fake()->numberBetween(1,3),
-            'name' => 'John Doe',
-            'email' => 'johnd@example.com',
-            'password' => Hash::make('password')
-        ]);
+        $file = fopen(database_path('./seeders/data/users.csv'), 'r');
+        $headers = fgetcsv($file);
+
+        while (($row = fgetcsv($file)) !== false) {
+            // Hashes the password before adding to db
+            $row[4] = Hash::make($row[4]);
+            DB::table('users')->insert(array_combine($headers, $row));
+        }
     }
 }
