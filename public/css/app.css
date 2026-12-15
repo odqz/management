@@ -2,6 +2,7 @@
 @import './components/sidebar.css';
 @import './components/navbar.css';
 @import './projects/index.css';
+@import './tasks/index.css';
 
 @font-face {
   font-family: 'Quicksand regular';
