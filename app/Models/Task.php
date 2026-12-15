@@ -19,11 +19,11 @@ class Task extends Model
 
     public function project(): BelongsTo
     {
-        return $this->belongsTo(Project::class, 'proj_id', 'project_id');   
+        return $this->belongsTo(Project::class, 'project_id', 'proj_id');   
     }
 
     public function position(): BelongsTo
     {
-        return $this->belongsTo(Position::class, 'pos_id', 'position_id');
+        return $this->belongsTo(Position::class, 'position_id', 'pos_id');
     }
 }

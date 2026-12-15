@@ -19,7 +19,7 @@ class Project extends Model
 
     public function tasks(): HasMany
     {
-        return $this->hasMany(Task::class, 'proj_id', 'project_id');
+        return $this->hasMany(Task::class, 'project_id', 'proj_id');
     }
 
     public function positions(): HasMany

@@ -23,8 +23,13 @@ class Position extends Model
         return $this->belongsTo(Project::class, 'proj_id', 'project_id');   
     }
 
+    public function user(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'user_id', 'id');
+    }
+
     public function tasks(): HasMany
     {
-        return $this->hasMany(Task::class, 'pos_id', 'position_id');
+        return $this->hasMany(Task::class, 'position_id', 'pos_id');
     }
 }

@@ -34,7 +34,7 @@ class User extends Authenticatable
 
     public function positions(): HasMany
     {
-        return $this->hasMany(Position::class, 'id', 'user_id');
+        return $this->hasMany(Position::class, 'user_id', 'id');
     }
 
     public function role(): BelongsTo
