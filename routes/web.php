@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Auth\AuthController;
 use App\Http\Controllers\ProjectController;
+use App\Http\Controllers\TaskController;
 use Illuminate\Support\Facades\Route;
 
 // Define the routes that can only be accessed by guests
@@ -20,7 +21,7 @@ Route::middleware('auth')->group(function () {
     
     // For testing purposes
     Route::resource('/projects', ProjectController::class)->name('projects', ProjectController::class);
-    Route::get('/tasks', function () { return view('dashboard'); })->name('tasks');
+    Route::resource('/tasks', TaskController::class)->name('tasks', TaskController::class);
     Route::get('/teams', function () { return view('dashboard'); })->name('teams');
     Route::get('/pictures', function () { return view('dashboard'); })->name('pictures');
     Route::get('/settings', function () { return view('dashboard'); })->name('settings');
