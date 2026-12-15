@@ -1,6 +1,8 @@
 <?php
 
 use App\Http\Controllers\Auth\AuthController;
+use App\Http\Controllers\PictureController;
+use App\Http\Controllers\PositionController;
 use App\Http\Controllers\ProjectController;
 use App\Http\Controllers\TaskController;
 use Illuminate\Support\Facades\Route;
@@ -22,9 +24,9 @@ Route::middleware('auth')->group(function () {
     // For testing purposes
     Route::resource('/projects', ProjectController::class)->name('projects', ProjectController::class);
     Route::resource('/tasks', TaskController::class)->name('tasks', TaskController::class);
-    Route::get('/teams', function () { return view('dashboard'); })->name('teams');
-    Route::get('/pictures', function () { return view('dashboard'); })->name('pictures');
-    Route::get('/settings', function () { return view('dashboard'); })->name('settings');
+    Route::resource('/teams', PositionController::class)->name('teams', PositionController::class);
+    Route::resource('/pictures', PictureController::class)->name('pictures', PictureController::class);
+    Route::get('/settings', function () { return view('settings.edit'); })->name('settings.edit');
 
     // Log out a user
     Route::delete('/logout', [AuthController::class, 'logout'])->name('logout');
