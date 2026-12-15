@@ -31,7 +31,7 @@
           <td>{{ $task->position->user->name }}</td>
           <td>{{ $task->task_issue_date }}</td>
           <td>{{ $task->task_finish_date }}</td>
-          <td>{{ $task->task_status }}</td>
+          <td class="task-task-status {{ $task->task_status }}">{{ ucfirst($task->task_status) }}</td>
           <td>
             <div class="task-actions">
               <button class="task-edit-btn">
@@ -47,4 +47,4 @@
       </tbody>
     </table>
   </div>
-  </x-layout>
+</x-layout>

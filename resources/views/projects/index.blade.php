@@ -18,8 +18,8 @@
 
           <div class="project-options">
             <div class="project-stats">
-              <p class="project-status {{ $project->proj_status }}">{{ $project->proj_status }}</p>
-              <p class="project-type {{ $project->proj_type }}">{{ $project->proj_type }}</p>
+              <p class="project-status {{ $project->proj_status }}">{{ ucfirst($project->proj_status) }}</p>
+              <p class="project-type {{ $project->proj_type }}">{{ ucfirst($project->proj_type) }}</p>
             </div>
 
             <a href="">

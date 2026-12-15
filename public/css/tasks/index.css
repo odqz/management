@@ -71,12 +71,42 @@
 
 .task {
   border: 4px solid var(--secondary);
+  transition: all 0.2s ease;
 }
 
 .task > td > a {
   text-decoration: none;
   color: #6c929c;
   font-family: 'Quicksand bold';
+  transition: all 0.6s ease;
+}
+
+.task > td > a:hover {
+  text-decoration: underline;
+}
+
+.task-task-status {
+  font-family: 'Quicksand bold';
+}
+
+.task-task-status.plan {
+  color: #277da1;
+}
+
+.task-task-status.design {
+  color: #4d908e;
+}
+
+.task-task-status.development {
+  color: #90be6d;
+}
+
+.task-task-status.testing {
+  color: #f9844a;
+}
+
+.task-task-status.review {
+  color: #f3722c;
 }
 
 .task-edit-btn,
@@ -90,6 +120,7 @@
 .task-edit-btn > i,
 .task-delete-btn > i {
   font-size: 16px;
+  transition: all 0.4s ease;
 }
 
 .task-edit-btn {
@@ -99,4 +130,9 @@
 .task-delete-btn {
   background-color: #f32c2c;
   color: #ebebeb;
+}
+
+.task-edit-btn:hover,
+.task-delete-btn:hover {
+  transform: scale(1.1);
 }
