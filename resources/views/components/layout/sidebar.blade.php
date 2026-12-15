@@ -13,7 +13,7 @@
         <i class="fa fa-code-branch"></i>
         <p>Projects</p>
       </a>
-      <a href="{{ route('tasks') }}" class="sidebar-link {{ Route::is('tasks') ? 'active' : '' }}">
+      <a href="{{ route('tasks.index') }}" class="sidebar-link {{ Route::is('tasks') ? 'active' : '' }}">
         <i class="fa fa-list-ul"></i>
         <p>Tasks</p>
       </a>
