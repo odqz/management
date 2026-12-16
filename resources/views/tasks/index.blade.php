@@ -1,16 +1,17 @@
+<!-- TAI stands for TAsk Index -->
 <x-layout.layout>
   <x-layout.navbar></x-layout.navbar>
-  <div class="tasks-container">
-    <div class="tasks-title">
-      <h2>Tasks</h2>
+  <div class="tai-wrapper">
+    <div class="tai-head">
+      <h2 class="task">Tasks</h2>
       <button>
         <i class="fa fa-plus"></i>
         <p>Create New</p>
       </button>
     </div>
 
-    <table class="tasks">
-      <thead class="tasks-header">
+    <table class="tai-cards">
+      <thead class="tai-card-head">
         <tr>
           <th>Task</th>
           <th>Project</th>
@@ -23,21 +24,21 @@
       </thead>
       <tbody>
         @foreach($tasks as $task)
-        <tr class="task">
+        <tr class="tai-card">
           <td>
-            <a href="">{{ $task->task_name }}</a>
+            <a href="{{ route('tasks.edit', ['task' => $task]) }}">{{ $task->task_name }}</a>
           </td>
           <td>{{ $task->project->proj_name }}</td>
           <td>{{ $task->position->user->name }}</td>
           <td>{{ $task->task_issue_date }}</td>
           <td>{{ $task->task_finish_date }}</td>
-          <td class="task-task-status {{ $task->task_status }}">{{ ucfirst($task->task_status) }}</td>
+          <td class="tai-card-status {{ $task->task_status }}">{{ ucfirst($task->task_status) }}</td>
           <td>
-            <div class="task-actions">
-              <button class="task-edit-btn">
+            <div>
+              <button class="tai-card-btn edit">
                 <i class="fa fa-pen-to-square"></i>
               </button>
-              <button class="task-delete-btn">
+              <button class="tai-card-btn delete">
                 <i class="fa fa-trash"></i>
               </button>
             </div>

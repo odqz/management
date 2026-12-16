@@ -1,24 +1,24 @@
-.project-container {
+.pi-wrapper {
   display: flex;
   flex-direction: column;
   gap: 20px;
   padding: 24px 32px;
 }
 
-.projects-title {
+.pi-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.projects-title > h2 {
+.pi-head > h2 {
   color: #ebebeb;
   font-family: 'Quicksand bold';
   letter-spacing: 1px;
   font-size: 26px;
 }
 
-.projects-title > button {
+.pi-head > button {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -33,22 +33,22 @@
   filter: opacity(90%);
 }
 
-.projects-title > button:hover {
+.pi-head> button:hover {
   background-color: #299617;
 }
 
-.projects-title > button > p {
+.pi-head > button > p {
   font-family: 'Quicksand bold';
 }
 
-.projects {
+.pi-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 32px;
   border-radius: 8px;
 }
 
-.project {
+.pi-card {
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -58,40 +58,36 @@
   transition: all 0.3s ease;
 }
 
-.project:hover {
+.pi-card:hover {
   transform: translateY(-4px);
   border: 1px solid var(--text);
 }
 
-.project-info {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.project-info > h3 {
+.pi-card-name {
   font-family: 'Quicksand bold';
   letter-spacing: 1px;
   color: var(--text);
   font-size: 22px;
+  margin-bottom: 6px;
 }
 
-.project-info > p {
+.pi-card-desc {
   color: var(--accent);
 }
 
-.project-options {
+.pi-card-items {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.project-stats {
+.pi-card-items > div {
   display: flex;
   gap: 8px;
 }
 
-.project-stats > p {
+.pi-card-status,
+.pi-card-type {
   padding: 6px 12px;
   border-radius: 25px;
   color: #ebebeb;
@@ -99,35 +95,35 @@
   filter: opacity(90%);
 }
 
-.project-status.planned {
+.pi-card-status.planned {
   background-color: #277da1;
 }
 
-.project-status.active {
+.pi-card-status.active {
   background-color: #f3722c;
   color: var(--primary);
 }
 
-.project-status.completed {
+.pi-card-status.completed {
   background-color: #376e24;
 }
 
-.project-type.public {
+.pi-card-type.public {
   background-color: #f9c74f;
   color: var(--primary);
 }
 
-.project-type.private {
+.pi-card-type.private {
   background-color: #577590;
 }
 
-.project-options > a > i {
+.pi-card-link > i {
   color: var(--text);
   font-size: 20px;
   transition: all 0.3s ease;
 }
 
-.project-options > a:hover > i {
+.pi-card-link:hover > i {
   color: #ebebeb;
   transform: scale(1.3);
 }

@@ -1,28 +1,29 @@
+<!-- PI stands for Project Index -->
 <x-layout.layout>
   <x-layout.navbar></x-layout.navbar>
-  <div class="project-container">
-    <div class="projects-title">
+  <div class="pi-wrapper">
+    <div class="pi-head">
       <h2>Projects</h2>
       <button>
         <i class="fa fa-plus"></i>
         <p>Create New</p>
       </button>
     </div>
-    <div class="projects">
+    <div class="pi-cards">
       @foreach($projects as $project)
-        <div class="project">
-          <div class="project-info">
-            <h3>{{ $project->proj_name }}</h3>
-            <p>{{ $project->proj_description }}</p>
+        <div class="pi-card">
+          <div>
+            <h3 class="pi-card-name">{{ $project->proj_name }}</h3>
+            <p class="pi-card-desc">{{ $project->proj_description }}</p>
           </div>
 
-          <div class="project-options">
-            <div class="project-stats">
-              <p class="project-status {{ $project->proj_status }}">{{ ucfirst($project->proj_status) }}</p>
-              <p class="project-type {{ $project->proj_type }}">{{ ucfirst($project->proj_type) }}</p>
+          <div class="pi-card-items">
+            <div>
+              <p class="pi-card-status {{ $project->proj_status }}">{{ ucfirst($project->proj_status) }}</p>
+              <p class="pi-card-type {{ $project->proj_type }}">{{ ucfirst($project->proj_type) }}</p>
             </div>
 
-            <a href="">
+            <a href="{{ route('projects.edit', ['project' => $project]) }}" class="pi-card-link">
               <i class="fa fa-arrow-right"></i>
             </a>
           </div>
