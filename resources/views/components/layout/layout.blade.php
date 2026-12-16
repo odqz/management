@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="{{ asset('css/app.css') }}">
   <link rel="stylesheet" href="{{ asset('fontawesome/css/fontawesome.min.css') }}">
   <link rel="stylesheet" href="{{ asset('fontawesome/css/solid.min.css') }}">
+  <script src="{{ asset('js/modal.js') }}" defer></script>
 </head>
 <body>
   @if(Auth::check())

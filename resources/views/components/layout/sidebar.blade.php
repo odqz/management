@@ -25,7 +25,7 @@
         <i class="fa fa-image"></i>
         <p>Pictures</p>
       </a>
-      <a href="{{ route('settings.edit') }}" class="sidebar-link {{ Route::is('settings.edit') ? 'active' : '' }}">
+      <a href="" class="sidebar-link">
         <i class="fa fa-sliders"></i>
         <p>Settings</p>
       </a>

@@ -1,6 +1,6 @@
 <!-- TAI stands for TAsk Index -->
 <x-layout.layout>
-  <x-layout.navbar></x-layout.navbar>
+  <x-layout.navbar/>
   <div class="tai-wrapper">
     <div class="tai-head">
       <h2 class="task">Tasks</h2>

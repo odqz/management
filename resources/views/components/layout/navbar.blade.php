@@ -19,7 +19,7 @@
         <i class="fa fa-folder-plus"></i>
       </a>
     </div>
-    <a href="{{ route('settings.edit') }}" class="navbar-user-settings">
+    <a href="" class="navbar-user-settings">
       <img src="{{ asset('img/pfp.jpg') }}" alt="User profile photo">
       <h2>{{ Auth::user()->name }}</h2>
     </a>
