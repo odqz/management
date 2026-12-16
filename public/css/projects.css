@@ -1,3 +1,6 @@
+/* 
+  Projects Index page styles 
+*/
 .pi-wrapper {
   display: flex;
   flex-direction: column;
@@ -126,4 +129,121 @@
 .pi-card-link:hover > i {
   color: #ebebeb;
   transform: scale(1.3);
+}
+
+/* 
+  Create Project Modal styles
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Modal */
+.pi-modal-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.pi-modal {
+  background-color: var(--primary);
+  border-radius: 8px;
+  max-width: 700px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modalSlideIn 0.3s ease-out;
+  padding: 20px 24px;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pi-modal-head {
+  display: flex;
+  justify-content: space-between;
+}
+
+.pi-modal-head > h3 {
+  color: #ebebeb;
+  font-family: 'Quicksand bold';
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+.pi-modal-head > button {
+  background-color: var(--secondary);
+  border: none;
+  padding: 6px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pi-modal-head > button > i {
+  font-size: 18px;
+  color: var(--text);
+}
+
+/* 
+  Projects Edit page styles 
+*/
+.pe-wrapper {
+  padding: 24px 32px;
+}
+
+.pe-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pe-head > h2 {
+  color: #ebebeb;
+  font-family: 'Quicksand bold';
+  letter-spacing: 1px;
+  font-size: 32px;
+}
+
+.pe-head > button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background-color: #f9c74f;
+  border: none;
+  font-size: 16px;
+  color: var(--primary);
+  letter-spacing: 1px;
+  border-radius: 8px;
+  transition: all 0.6s ease;
+  filter: opacity(90%);
+}
+
+.pe-head> button:hover {
+  background-color: #ffda85;
+}
+
+.pe-head > button > p {
+  font-family: 'Quicksand bold';
 }
