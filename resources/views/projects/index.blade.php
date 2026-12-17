@@ -44,72 +44,53 @@
         </button>
       </div>
 
-      <form action="">
-        <!-- Name -->
-        <div class="field">
-          <label for="">Project Name</label>
-          <input type="text">
+      <form action="{{ route('projects.store') }}" method="post" id="pi-modal-form">
+        @csrf
+        <div class="pi-modal-field">
+          <label for="proj_name">Project Name</label>
+          <input type="text" name="proj_name" max="120" required placeholder="Enter project name">
         </div>
 
-        <!-- Description -->
-        <div class="field">
-          <label for="">Project Description</label>
-          <input type="text">
+        <div class="pi-modal-field">
+          <label for="proj_description">Project Description</label>
+          <textarea name="proj_description" max="300" placeholder="Enter project description"></textarea>
         </div>
 
-        <!-- Status -->
-        <div class="field">
-          <label for="">Project Status</label>
-          <input type="text">
+        <div class="pi-modal-field">
+          <label for="proj_status">Project Status</label>
+          <select name="proj_status">
+            <option value disabled selected label="Select Status"></option>
+            <option value="planned">Planned</option>
+            <option value="active">Active</option>
+            <option value="completed">Completed</option>
+          </select>
         </div>
 
-        <!-- Type -->
-        <div class="field">
-          <label for="">Project Type</label>
-          <input type="text">
+        <div class="pi-modal-field">
+          <label for="proj_type">Project Type</label>
+          <select name="proj_type">
+            <option value disabled selected label="Select Type"></option>
+            <option value="public">Public</option>
+            <option value="private">Private</option>
+          </select>
         </div>
-
-        <!-- Access Code -->
-        <div class="field">
-          <label for="">Project Access Code</label>
-          <input type="text">
-        </div>
-
-        <!-- Start Date (default now) -->
-        <div class="field">
-          <label for="">Project Start Date</label>
-          <input type="text">
-        </div>
-
-        <!-- End Date -->
-        <div class="field">
-          <label for="">Project End Date</label>
-          <input type="text">
-        </div>
-
-        <div class="pi-modal-actions">
-          <button type="button" onclick="closeModal('createProjectModal')">
-            <i class="fa fa-times"></i>
-            <p>Cancel</p>
-          </button>
-
-          <button type="submit">
-            <i class="fa fa-plus"></i>
-            <p>Create Project</p>
-          </button>
+        
+        <div class="pi-modal-field">
+          <label for="proj_access_code">Project Access Code</label>
+          <input type="text" name="proj_access_code" placeholder="Enter project access code">
         </div>
       </form>
 
-      <!-- <div>
-          <button onclick="closeModal('createProjectModal')">
-            <i></i>
-            Cancel
-          </button>
-          <button>
-            <i></i>
-            Create Event
-          </button>
-        </div> -->
+      <div class="pi-modal-actions">
+        <button type="button" onclick="closeModal('createProjectModal')" class="pi-modal-btn cancel">
+          <i class="fa fa-times"></i>
+          <p>Cancel</p>
+        </button>
+        <button type="submit" form="pi-modal-form" class="pi-modal-btn create">
+          <i class="fa fa-plus"></i>
+          <p>Create Project</p>
+        </button>
+      </div>
     </div>
   </div>
-  </x-layout>
+</x-layout>
