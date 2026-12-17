@@ -21,7 +21,16 @@ class ProjectController extends Controller
      */
     public function store(StoreProjectRequest $request)
     {
-        dd($request->all());
+        $project = Project::create([
+            'proj_name' => $request->proj_name,
+            'proj_description' => $request->proj_description,
+            'proj_status' => $request->proj_status,
+            'proj_type' => $request->proj_type,
+            'proj_access_code' => $request->proj_access_code,
+            'proj_start_date' => $request->proj_start_date == null ? date('Y-m-d') : $request->proj_start_date,
+        ]);
+
+        return redirect()->route("projects.edit", ['project' => $project]);
     }
 
     /**

@@ -77,7 +77,12 @@
         
         <div class="pi-modal-field">
           <label for="proj_access_code">Project Access Code</label>
-          <input type="text" name="proj_access_code" placeholder="Enter project access code">
+          <input type="text" name="proj_access_code" required placeholder="YE58RZ" style="text-transform:uppercase;">
+        </div>
+
+        <div class="pi-modal-field">
+          <label for="proj_start_date">Start Date ( Leave blank to use today's date )</label>
+          <input type="date" name="proj_start_date">
         </div>
       </form>
 
