@@ -12,7 +12,7 @@ class StoreProjectRequest extends FormRequest
      */
     public function authorize(): bool
     {
-        return false;
+        return true;
     }
 
     /**
@@ -23,7 +23,11 @@ class StoreProjectRequest extends FormRequest
     public function rules(): array
     {
         return [
-            //
+            'proj_name' => 'required|string|max:120',
+            'proj_description' => 'required|string',
+            'proj_status' => 'required|string',
+            'proj_type' => 'required|string',
+            'proj_access_code' => 'required|string|min:6|max:6|uppercase|alpha_num:ascii',
         ];
     }
 }

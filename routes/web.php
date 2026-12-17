@@ -21,12 +21,10 @@ Route::middleware('guest')->group(function () {
 Route::middleware('auth')->group(function () {
     Route::get('/', function () { return view('dashboard'); })->name('dashboard');
     
-    // For testing purposes
-    Route::resource('/projects', ProjectController::class)->name('projects', ProjectController::class);
-    Route::resource('/tasks', TaskController::class)->name('tasks', TaskController::class);
+    Route::resource('/projects', ProjectController::class)->except(['create', 'show'])->name('projects', ProjectController::class);
+    Route::resource('/tasks', TaskController::class)->except(['create', 'show'])->name('tasks', TaskController::class);
     Route::resource('/teams', PositionController::class)->name('teams', PositionController::class);
     Route::resource('/pictures', PictureController::class)->name('pictures', PictureController::class);
-    Route::get('/settings', function () { return view('settings.edit'); })->name('settings.edit');
 
     // Log out a user
     Route::delete('/logout', [AuthController::class, 'logout'])->name('logout');

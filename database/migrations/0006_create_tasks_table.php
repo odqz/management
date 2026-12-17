@@ -17,7 +17,7 @@ return new class extends Migration
             $table->foreignId('position_id')->constrained('positions', 'pos_id')->onDelete('cascade');
             $table->string('task_name', 80);
             $table->text('task_description');
-            $table->enum('task_status', ['plan', 'design', 'development', 'testing', 'review']);
+            $table->enum('task_status', ['plan', 'design', 'development', 'testing', 'review', 'complete']); 
             $table->date('task_issue_date');
             $table->date('task_finish_date')->nullable();
         });
