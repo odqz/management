@@ -59,6 +59,7 @@
   border-radius: 8px;
   border: 1px solid var(--accent);
   transition: all 0.3s ease;
+  /* height: min-content; */
 }
 
 .pi-card:hover {

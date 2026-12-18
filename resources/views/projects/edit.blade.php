@@ -9,7 +9,9 @@
           <i class="fa fa-pen-to-square"></i>
           <p>Edit Project</p>
         </button>
-        <form action="">
+        <form action="{{ route('projects.destroy', ['project' => $project]) }}" method="post">
+          @csrf
+          @method('DELETE')
           <button class="pe-delete-btn">
             <i class="fa fa-trash"></i>
             <p>Delete Project</p>
