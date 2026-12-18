@@ -1,0 +1,12 @@
+id,role_id,name,email,password
+1,2,John Smith,john.smith@example.com,DemoPass123!
+2,2,Emily Johnson,emily.johnson@example.com,DemoPass456!
+3,2,Michael Brown,michael.brown@example.com,DemoPass789!
+4,2,Sarah Davis,sarah.davis@example.com,DemoPass321!
+5,2,David Wilson,david.wilson@example.com,DemoPass654!
+6,2,Jessica Taylor,jessica.taylor@example.com,DemoPass987!
+7,2,Daniel Anderson,daniel.anderson@example.com,DemoPass147!
+8,2,Olivia Thomas,olivia.thomas@example.com,DemoPass258!
+9,2,James Martinez,james.martinez@example.com,DemoPass369!
+10,2,Sophia Garcia,sophia.garcia@example.com,DemoPass741!
+11,1,Almighty Admin,admin@example.com,admin
