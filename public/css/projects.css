@@ -297,7 +297,7 @@
 .pe-wrapper {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 10px;
   padding: 24px 32px;
 }
 
@@ -311,7 +311,7 @@
   color: #ebebeb;
   font-family: 'Quicksand bold';
   letter-spacing: 1px;
-  font-size: 32px;
+  font-size: 38px;
 }
 
 .pe-head-actions {
@@ -319,7 +319,8 @@
   gap: 16px;
 }
 
-.pe-head-actions > button {
+.pe-edit-btn,
+.pe-delete-btn {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -341,12 +342,84 @@
   color: #ebebeb;
 }
 
-.pe-head-actions > button:hover {
+.pe-edit-btn:hover,
+.pe-delete-btn:hover {
   transform: translateY(-4px);
 }
 
-.pe-head-actions > button > p {
+.pe-edit-btn > p,
+.pe-delete-btn > p {
   font-family: 'Quicksand bold';
+}
+
+.pe-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.pe-body-desc {
+  max-width: 720px;
+  color: var(--text);
+}
+
+.pe-body-times {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pe-body-times > p {
+  color: var(--text);
+  font-family: 'Quicksand bold';
+}
+
+.pe-body-stats {
+  display: flex;
+  gap: 8px;
+}
+
+.pe-body-stats > p {
+  width: min-content;
+  background-color: #277da1;
+  padding: 6px 12px;
+  border-radius: 25px;
+}
+
+.pe-body-stats > p .planned {
+  background-color: #277da1;
+}
+
+.pe-body-stats > p.active {
+  background-color: #f3722c;
+  color: var(--primary);
+}
+
+.pe-body-stats > p.completed {
+  background-color: #376e24;
+}
+
+.pe-body-stats > p.public {
+  background-color: #f9c74f;
+  color: var(--primary);
+}
+
+.pe-body-stats > p.private {
+  background-color: #577590;
+}
+
+.pe-table {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pe-table > h3 {
+  font-size: 24px;
+  color: #ebebeb;
+  font-family: 'Quicksand bold';
+  letter-spacing: 1px;
 }
 
 .pe-task-columns {
@@ -431,4 +504,8 @@
 .pe-task-move > button:hover > i {
   color: #ebebeb;
   transform: scale(1.15);
+}
+
+.pe-task-column > p {
+  color: var(--text);
 }
