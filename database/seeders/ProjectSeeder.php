@@ -17,6 +17,8 @@ class ProjectSeeder extends Seeder
         $headers = fgetcsv($file);
 
         while (($row = fgetcsv($file)) !== false) {
+            // If the project end date is empty, sets it to null
+            $row[7] = $row[7] ? $row[7] : null;
             DB::table('projects')->insert(array_combine($headers, $row));
         }
     }

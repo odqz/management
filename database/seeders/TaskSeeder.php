@@ -17,6 +17,8 @@ class TaskSeeder extends Seeder
         $headers = fgetcsv($file);
 
         while (($row = fgetcsv($file)) !== false) {
+            // If the task finish date is empty, sets it to null
+            $row[7] = $row[7] ? $row[7] : null;
             DB::table('tasks')->insert(array_combine($headers, $row));
         }
     }

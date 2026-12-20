@@ -17,6 +17,8 @@ class PositionSeeder extends Seeder
         $headers = fgetcsv($file);
 
         while (($row = fgetcsv($file)) !== false) {
+            // If the position end date is empty, sets it to null
+            $row[5] = $row[5] ? $row[5] : null;
             DB::table('positions')->insert(array_combine($headers, $row));
         }
     }
