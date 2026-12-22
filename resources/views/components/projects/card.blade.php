@@ -9,15 +9,16 @@
   <div class="ps-task-items">
     <p>{{ $task_issue_date }}</p>
     <div class="ps-task-moves">
-      <form action="" class="ps-task-move back">
+      <form action="{{ route('tasks.update-status-back', ['task_id' => $task_id]) }}" method="post" class="ps-task-move back">
         @csrf
+        @method('PATCH')
         <button type="submit">
           <i class="fa fa-circle-arrow-left"></i>
         </button>
       </form>
-      
-      <form action="" class="ps-task-move forward">
+      <form action="{{ route('tasks.update-status-forward', ['task_id' => $task_id]) }}" method="post" class="ps-task-move forward">
         @csrf
+        @method('PATCH')
         <button type="submit">
           <i class="fa fa-circle-arrow-right"></i>
         </button>

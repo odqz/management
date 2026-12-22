@@ -26,7 +26,7 @@
         @foreach($tasks as $task)
         <tr class="tai-card">
           <td>
-            <a href="{{ route('tasks.edit', ['task' => $task]) }}">{{ $task->task_name }}</a>
+            <a href="{{ route('tasks.show', ['task' => $task]) }}">{{ $task->task_name }}</a>
           </td>
           <td>{{ $task->project->proj_name }}</td>
           <td>{{ $task->position->user->name }}</td>

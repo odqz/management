@@ -17,14 +17,6 @@ class TaskController extends Controller
     }
 
     /**
-     * Show the form for creating a new resource.
-     */
-    public function create()
-    {
-        //
-    }
-
-    /**
      * Store a newly created resource in storage.
      */
     public function store(StoreTaskRequest $request)
@@ -37,15 +29,7 @@ class TaskController extends Controller
      */
     public function show(Task $task)
     {
-        //
-    }
-
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(Task $task)
-    {
-        return view('tasks.edit', ['task' => $task]);
+        return view('tasks.show', ['task' => $task]);
     }
 
     /**
@@ -54,6 +38,52 @@ class TaskController extends Controller
     public function update(UpdateTaskRequest $request, Task $task)
     {
         //
+    }
+
+    /**
+     * Update the specified resources status in storage by moving it back one
+     */
+    public function updateStatusBack(Int $task_id)
+    {
+        $task = Task::find($task_id);
+
+        $status = 'plan';
+
+        if ($task->task_status == 'complete')
+            $status = 'review';
+        elseif ($task->task_status == 'review')
+            $status = 'testing';
+        elseif ($task->task_status == 'testing')
+            $status = 'development';
+        elseif ($task->task_status == 'development')
+            $status = 'design';
+
+        $task->update([ 'task_status' => $status ]);
+
+        return redirect()->back();
+    }
+
+    /**
+     * Update the specified resources status in storage by moving it up one
+     */
+    public function updateStatusForward(Int $task_id)
+    {
+        $task = Task::find($task_id);
+
+        $status = 'complete';
+
+        if ($task->task_status == 'plan')
+            $status = 'design';
+        elseif ($task->task_status == 'design')
+            $status = 'development';
+        elseif ($task->task_status == 'development')
+            $status = 'testing';
+        elseif ($task->task_status == 'testing')
+            $status = 'review';
+
+        $task->update([ 'task_status' => $status ]);
+
+        return redirect()->back();
     }
 
     /**

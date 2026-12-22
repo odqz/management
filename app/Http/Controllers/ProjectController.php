@@ -30,11 +30,11 @@ class ProjectController extends Controller
             'proj_start_date' => $request->proj_start_date == null ? date('Y-m-d') : $request->proj_start_date,
         ]);
 
-        return redirect()->route("projects.edit", ['project' => $project]);
+        return redirect()->route("projects.show", ['project' => $project]);
     }
 
     /**
-     * Show the display page of the specified resource.
+     * Display the specified resource.
      */
     public function show(Project $project)
     {
@@ -46,7 +46,7 @@ class ProjectController extends Controller
      */
     public function update(UpdateProjectRequest $request, Project $project)
     {
-        //
+        dd($request->all(), $project);
     }
 
     /**

@@ -21,9 +21,19 @@ Route::middleware('guest')->group(function () {
 Route::middleware('auth')->group(function () {
     Route::get('/', function () { return view('dashboard'); })->name('dashboard');
     
+    // Routes for projects pages
     Route::resource('/projects', ProjectController::class)->except(['create', 'edit'])->name('projects', ProjectController::class);
+    
+    // Routes for tasks pages
     Route::resource('/tasks', TaskController::class)->except(['create', 'edit'])->name('tasks', TaskController::class);
+    // For projects show page, moves tasks between categories
+    Route::patch('/tasks/{task_id}/update-status-back', [TaskController::class, 'updateStatusBack'])->name('tasks.update-status-back');
+    Route::patch('/tasks/{task_id}/update-status-forward', [TaskController::class, 'updateStatusForward'])->name('tasks.update-status-forward');
+    
+    // Routes for teams pages
     Route::resource('/teams', PositionController::class)->name('teams', PositionController::class);
+    
+    // Routes for pictures pages
     Route::resource('/pictures', PictureController::class)->name('pictures', PictureController::class);
 
     // Log out a user
