@@ -1,8 +1,17 @@
+/* Styles for componenets */
 @import './components/sidebar.css';
 @import './components/navbar.css';
+
+/* Styles for login and register */
 @import './auth.css';
-@import './projects.css';
-@import './tasks.css';
+
+/* Styles for projects pages */
+@import './projects/index.css';
+@import './projects/show.css';
+@import './projects/card.css';
+
+/* Styles for tasks pages */
+@import './tasks/index.css';
 
 @font-face {
   font-family: 'Quicksand regular';

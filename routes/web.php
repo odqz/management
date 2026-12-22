@@ -21,8 +21,8 @@ Route::middleware('guest')->group(function () {
 Route::middleware('auth')->group(function () {
     Route::get('/', function () { return view('dashboard'); })->name('dashboard');
     
-    Route::resource('/projects', ProjectController::class)->except(['create', 'show'])->name('projects', ProjectController::class);
-    Route::resource('/tasks', TaskController::class)->except(['create', 'show'])->name('tasks', TaskController::class);
+    Route::resource('/projects', ProjectController::class)->except(['create', 'edit'])->name('projects', ProjectController::class);
+    Route::resource('/tasks', TaskController::class)->except(['create', 'edit'])->name('tasks', TaskController::class);
     Route::resource('/teams', PositionController::class)->name('teams', PositionController::class);
     Route::resource('/pictures', PictureController::class)->name('pictures', PictureController::class);
 

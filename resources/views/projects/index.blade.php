@@ -23,7 +23,7 @@
             <p class="pi-card-type {{ $project->proj_type }}">{{ ucfirst($project->proj_type) }}</p>
           </div>
 
-          <a href="{{ route('projects.edit', ['project' => $project]) }}" class="pi-card-link">
+          <a href="{{ route('projects.show', ['project' => $project]) }}" class="pi-card-link">
             <i class="fa fa-arrow-right"></i>
           </a>
         </div>

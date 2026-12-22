@@ -34,11 +34,11 @@ class ProjectController extends Controller
     }
 
     /**
-     * Show the form for editing the specified resource.
+     * Show the display page of the specified resource.
      */
-    public function edit(Project $project)
+    public function show(Project $project)
     {
-        return view('projects.edit', ['project' => $project]);
+        return view('projects.show', ['project' => $project]);
     }
 
     /**
